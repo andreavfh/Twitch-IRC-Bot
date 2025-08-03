@@ -1,0 +1,1 @@
+C:\Users\wolfd\dev\Sog\target\debug\Sog.exe: C:\Users\wolfd\dev\Sog\src\command_handler.rs C:\Users\wolfd\dev\Sog\src\commands\mod.rs C:\Users\wolfd\dev\Sog\src\commands\ping.rs C:\Users\wolfd\dev\Sog\src\main.rs

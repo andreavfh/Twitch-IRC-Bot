@@ -1,0 +1,17 @@
+C:\Users\wolfd\dev\Sog\target\debug\deps\twitch_oauth2-a1ccfac1882d2354.d: C:\Users\wolfd\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\twitch_oauth2-0.15.2\src\lib.rs C:\Users\wolfd\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\twitch_oauth2-0.15.2\src\client.rs C:\Users\wolfd\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\twitch_oauth2-0.15.2\src\id.rs C:\Users\wolfd\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\twitch_oauth2-0.15.2\src\scopes.rs C:\Users\wolfd\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\twitch_oauth2-0.15.2\src\scopes\validator.rs C:\Users\wolfd\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\twitch_oauth2-0.15.2\src\tokens.rs C:\Users\wolfd\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\twitch_oauth2-0.15.2\src\tokens\app_access_token.rs C:\Users\wolfd\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\twitch_oauth2-0.15.2\src\tokens\errors.rs C:\Users\wolfd\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\twitch_oauth2-0.15.2\src\tokens\user_token.rs C:\Users\wolfd\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\twitch_oauth2-0.15.2\src\types.rs
+
+C:\Users\wolfd\dev\Sog\target\debug\deps\libtwitch_oauth2-a1ccfac1882d2354.rmeta: C:\Users\wolfd\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\twitch_oauth2-0.15.2\src\lib.rs C:\Users\wolfd\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\twitch_oauth2-0.15.2\src\client.rs C:\Users\wolfd\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\twitch_oauth2-0.15.2\src\id.rs C:\Users\wolfd\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\twitch_oauth2-0.15.2\src\scopes.rs C:\Users\wolfd\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\twitch_oauth2-0.15.2\src\scopes\validator.rs C:\Users\wolfd\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\twitch_oauth2-0.15.2\src\tokens.rs C:\Users\wolfd\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\twitch_oauth2-0.15.2\src\tokens\app_access_token.rs C:\Users\wolfd\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\twitch_oauth2-0.15.2\src\tokens\errors.rs C:\Users\wolfd\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\twitch_oauth2-0.15.2\src\tokens\user_token.rs C:\Users\wolfd\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\twitch_oauth2-0.15.2\src\types.rs
+
+C:\Users\wolfd\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\twitch_oauth2-0.15.2\src\lib.rs:
+C:\Users\wolfd\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\twitch_oauth2-0.15.2\src\client.rs:
+C:\Users\wolfd\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\twitch_oauth2-0.15.2\src\id.rs:
+C:\Users\wolfd\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\twitch_oauth2-0.15.2\src\scopes.rs:
+C:\Users\wolfd\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\twitch_oauth2-0.15.2\src\scopes\validator.rs:
+C:\Users\wolfd\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\twitch_oauth2-0.15.2\src\tokens.rs:
+C:\Users\wolfd\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\twitch_oauth2-0.15.2\src\tokens\app_access_token.rs:
+C:\Users\wolfd\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\twitch_oauth2-0.15.2\src\tokens\errors.rs:
+C:\Users\wolfd\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\twitch_oauth2-0.15.2\src\tokens\user_token.rs:
+C:\Users\wolfd\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\twitch_oauth2-0.15.2\src\types.rs:
+
+# env-dep:CARGO_PKG_NAME=twitch_oauth2
+# env-dep:CARGO_PKG_VERSION=0.15.2
